@@ -1,0 +1,38 @@
+/* src/app/globals.css */
+
+:root {
+  /* Базовые поверхности (Тональная иерархия) */
+  --color-surface-dim: #131313;
+  --color-surface-low: #1C1B1B;
+  --color-surface-high: #2A2A2A;
+  --color-surface-highest: #353534;
+
+  /* Электрический синий (Primary) и Индустриальный оранжевый (Tertiary) */
+  --color-primary-base: #007FFF;
+  --color-primary-glow: #ABC7FF;
+  --color-tertiary-accent: #FF8C00;
+  
+  /* Текст и обводки */
+  --color-text-primary: #E5E2E1;
+  --color-text-secondary: #C1C6D7;
+  --color-on-primary: #002F66;
+  --color-ghost-border: rgba(65, 71, 84, 0.08); /* #414754 */
+
+  /* Типографика */
+  --font-heading: var(--font-space-grotesk), sans-serif;
+  --font-body: var(--font-inter), sans-serif;
+}
+
+body {
+  background-color: var(--color-surface-dim);
+  color: var(--color-text-secondary);
+  font-family: var(--font-body);
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--color-text-primary);
+  margin: 0;
+}

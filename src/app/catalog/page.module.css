@@ -1,0 +1,33 @@
+.main {
+  padding: 6rem 2rem 4rem;
+  background-color: var(--color-surface-dim);
+  background: 
+    linear-gradient(to bottom, rgba(19, 19, 19, 0.7) 0%, rgba(19, 19, 19, 1) 400px),
+    url('/img/hero/hero-bg.png') top center/100% auto no-repeat;
+  min-height: 100vh;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  margin-bottom: 3rem;
+  max-width: 800px;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.desc {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}

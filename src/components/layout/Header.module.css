@@ -1,0 +1,89 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  background-color: rgba(28, 27, 27, 0.4); /* surface-low with opacity */
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--color-ghost-border);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo a {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: var(--color-text-primary);
+  text-decoration: none;
+  letter-spacing: -0.02em;
+}
+
+.nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.navLink {
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.navLink:hover {
+  color: var(--color-primary-base);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+}
+
+.phone {
+  color: var(--color-text-primary);
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--color-ghost-border);
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.phone:hover {
+  border-color: var(--color-primary-glow);
+  color: var(--color-primary-glow);
+}
+
+.contacts {
+  display: flex;
+  align-items: center;
+}
+
+.btnSm {
+  background-color: var(--color-primary-base);
+  color: var(--color-on-primary);
+  border: none;
+  padding: 0.6rem 1.25rem;
+  border-radius: 6px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btnSm:hover {
+  background-color: var(--color-primary-glow);
+  box-shadow: 0 0 15px rgba(0, 127, 255, 0.4);
+}
